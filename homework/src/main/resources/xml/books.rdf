@@ -1,0 +1,58 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:ex="http://example.org/book-recommendation#">
+  <ex:User rdf:about="http://example.org/user/Alice">
+    <ex:preferredTheme>Science Fiction</ex:preferredTheme>
+    <ex:readingLevel>Intermediate</ex:readingLevel>
+    <ex:name>Alice</ex:name>
+  </ex:User>
+  <ex:Book rdf:about="http://example.org/book/2dea92b4-d156-4a11-b613-78eb45e9f641">
+    <ex:theme>c</ex:theme>
+    <ex:readingLevel>c</ex:readingLevel>
+    <ex:author>c</ex:author>
+    <ex:title>c</ex:title>
+  </ex:Book>
+  <ex:Book rdf:about="http://example.org/book/HarryPotter">
+    <ex:readingLevel>Beginner</ex:readingLevel>
+    <ex:theme>Adventure</ex:theme>
+    <ex:theme>Fantasy</ex:theme>
+    <ex:author>J.K. Rowling</ex:author>
+    <ex:title>Harry Potter</ex:title>
+  </ex:Book>
+  <ex:Book rdf:about="http://example.org/book/HungerGames">
+    <ex:readingLevel>Beginner</ex:readingLevel>
+    <ex:author>Suzanne Collins</ex:author>
+    <ex:title>Hunger Games</ex:title>
+  </ex:Book>
+  <ex:Book rdf:about="http://example.org/book/Test2">
+    <ex:readingLevel>Beginner</ex:readingLevel>
+    <ex:theme>Test</ex:theme>
+    <ex:author>Test Author</ex:author>
+    <ex:title>test2</ex:title>
+  </ex:Book>
+  <ex:Book rdf:about="http://example.org/book/Dune">
+    <ex:readingLevel>Advanced</ex:readingLevel>
+    <ex:theme>Fantasy</ex:theme>
+    <ex:theme>Science Fiction</ex:theme>
+    <ex:author>Frank Herbert</ex:author>
+    <ex:title>Dune</ex:title>
+  </ex:Book>
+  <ex:Book rdf:about="http://example.org/book/TheSilentPatient">
+    <ex:readingLevel>Intermediate</ex:readingLevel>
+    <ex:theme>Murder</ex:theme>
+    <ex:theme>Mystery</ex:theme>
+    <ex:author>Alex Michaelides</ex:author>
+    <ex:title>The Silent Patient</ex:title>
+  </ex:Book>
+  <ex:Book rdf:about="http://example.org/book/82dd1af6-0765-4379-b565-3b4fa69cad61">
+    <ex:theme>a</ex:theme>
+    <ex:readingLevel>a</ex:readingLevel>
+    <ex:author>a</ex:author>
+    <ex:title>upload1</ex:title>
+  </ex:Book>
+  <ex:User rdf:about="http://example.org/user/Bob">
+    <ex:preferredTheme>Mystery</ex:preferredTheme>
+    <ex:readingLevel>Beginner</ex:readingLevel>
+    <ex:name>Bob</ex:name>
+  </ex:User>
+</rdf:RDF>
